@@ -2,7 +2,7 @@
 
 An application monitoring and analytics dashboard built with **Python, SQLite (SQL), Streamlit, and Plotly** to track API latency, error rates, and SLA compliance across backend endpoints.
 
-![Dashboard Screenshot](screenshot.png)
+![Dashboard Screenshot](demo_pic.jpg)
 
 ## Key Features
 - **SLA Threshold Alerting:** Real-time alerts when error rates or P95 latency breach configurable limits.
